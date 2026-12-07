@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/eb-garamond": "^5.3.0",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "leaflet": "^1.9.4",
     "pagefind": "^1.6.0",
     "satori": "^0.63.2",
